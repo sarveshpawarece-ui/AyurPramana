@@ -1,0 +1,35 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template_id": "starter_corpus_verification_v1",
+  "phase": "Phase 3",
+  "status": "TEMPLATE",
+  "description": "Verification checklist and two-person sign-off record for starter classical corpus segments prior to ingestion and corpus activation.",
+  "verification_record": {
+    "corpus_version_label": "",
+    "source_id": "",
+    "edition_id": "",
+    "licensing_status": "PENDING_REVIEW",
+    "overall_status": "NOT_REVIEWED",
+    "checklist": {
+      "edition_licensing_verified": false,
+      "sanskrit_devanagari_transcribed_from_authentic_edition": false,
+      "iast_transliteration_verified": false,
+      "locus_coordinates_verified": false,
+      "immutable_evidence_ids_validated": false,
+      "no_placeholder_or_machine_generated_sanskrit": false,
+      "two_person_scholar_signoff_complete": false
+    },
+    "transcriber": {
+      "name": "",
+      "qualification": "",
+      "completed_at_utc": ""
+    },
+    "independent_verifier": {
+      "name": "",
+      "qualification": "",
+      "verified_at_utc": ""
+    },
+    "segment_ids": [],
+    "notes": ""
+  }
+}

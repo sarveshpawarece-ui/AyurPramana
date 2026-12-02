@@ -1,0 +1,53 @@
+# Environment files (preserve .env.example templates)
+.env
+.env.*
+!.env.example
+!backend/.env.example
+!frontend/.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches & test artifacts
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+
+# Node / Frontend
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/.vite/
+
+# Databases, backups & WAL/SHM files
+*.db
+*.sqlite
+*.sqlite3
+*.sqlite-wal
+*.sqlite-shm
+*.db-wal
+*.db-shm
+*.bak
+*.bak-*
+
+# Model weights & vector indexes
+*.gguf
+*.bin
+*.safetensors
+*.pt
+*.pth
+*.onnx
+*.faiss
+*.index
+
+# IDEs, OS, and logs
+.vscode/
+.idea/
+*.log
+.DS_Store
+Thumbs.db

@@ -1,0 +1,63 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template_id": "safety_rule_authoring_v1",
+  "phase": "Phase 3",
+  "status": "TEMPLATE",
+  "description": "Blank authoring template for G0 triage and G5 clinical safety rules. Requires qualified clinician authoring, independent peer review, provenance rationale, and verified evidence_ids before activation.",
+  "allowed_categories": [
+    "GARBHINI",
+    "BALA",
+    "VRIDDHA",
+    "VIRUDDHA_AHARA",
+    "RITU",
+    "RED_FLAG"
+  ],
+  "allowed_actions": [
+    "WARN",
+    "BLOCK",
+    "REFER"
+  ],
+  "allowed_condition_fields": [
+    "PERSONA",
+    "INTENT",
+    "QUERY_LANGUAGE",
+    "TEXT_NORMALIZED",
+    "STRUCTURED_FLAG",
+    "AGE_GROUP",
+    "LIFE_STAGE",
+    "SEASON_TAG",
+    "DIETARY_PAIR_TAG",
+    "CLINICAL_CONTEXT_TAG"
+  ],
+  "rule_draft": {
+    "rule_id": "",
+    "title": "",
+    "category": "",
+    "action": "",
+    "severity": "",
+    "status": "DRAFT",
+    "gate": "G5",
+    "conditions": [
+      {
+        "field": "",
+        "operator": "",
+        "value": ""
+      }
+    ],
+    "patient_message": "",
+    "referral_guidance": "",
+    "evidence_ids": [],
+    "provenance": {
+      "source_rationale": "",
+      "created_by": "",
+      "created_by_qualification": "",
+      "created_at_utc": "",
+      "reviewed_by": "",
+      "reviewed_by_qualification": "",
+      "reviewed_at_utc": "",
+      "approved_by": "",
+      "approved_at_utc": ""
+    },
+    "notes": ""
+  }
+}

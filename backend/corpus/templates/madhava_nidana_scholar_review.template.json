@@ -1,0 +1,86 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "template_id": "madhava_nidana_scholar_review_v1",
+  "phase": "Phase 3",
+  "status": "TEMPLATE",
+  "description": "Two-person scholarly review and adjudication template for Madhavanidanam validation cases MN-VR-01 through MN-VR-11. All cases remain PENDING_SCHOLAR_REVIEW until independent qualified scholars complete review.",
+  "cases": [
+    {
+      "case_id": "MN-VR-01",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-02",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-03",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-04",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-05",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-06",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-07",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-08",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-09",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-10",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    },
+    {
+      "case_id": "MN-VR-11",
+      "review_status": "PENDING_SCHOLAR_REVIEW",
+      "primary_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "independent_reviewer": { "reviewer_id": "", "name": "", "qualification": "", "decision": "", "notes": "", "reviewed_at_utc": "" },
+      "adjudication": { "adjudicator_id": "", "final_decision": "", "evidence_ids": [], "adjudicated_at_utc": "", "rationale": "" }
+    }
+  ]
+}
